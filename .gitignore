@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# secrets and local state - never commit
+.env
+.cache.json
+.state.json
+*.tmp
+exports/
+
+# python
+__pycache__/
+*.pyc
